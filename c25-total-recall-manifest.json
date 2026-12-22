@@ -1,0 +1,25 @@
+{
+  "repo": "FacePrintPay/scripts",
+  "stack": [
+    ".sh(28)",
+    ".py(15)",
+    ".ps1(6)",
+    ".md(4)"
+  ],
+  "what_it_does": "[How the AiMetaverse Came to Life](https://aimetaverse.cloud) (`.aios/parental_context.json`)",
+  "file_count": 73,
+  "gh_pages_url": "https://faceprintpay.github.io/scripts/",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/scripts/aios_bootstrap.sh",
+    "recovered://ALL-FILES/termux_home/c25-builds/linked2/current/scripts/snapdragon/qdc/readme.md",
+    "recovered://ALL-FILES/termux_home/c25-monorepo/apps/linked2/scripts/snapdragon/qdc/readme.md",
+    "recovered://ALL-FILES/termux_home/c25-os25/products/linked2/scripts/snapdragon/qdc/readme.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-sovereign-product/src/Linked2-platform/scripts/snapdragon/qdc/readme.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-sovereign-product/src/Linked2-platform_salvage_1779151043/scripts/snapdragon/qdc/readme.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-sovereign-product/src/constellation25/scripts/snapdragon/qdc/readme.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-sovereign-product/src/llamacpp/scripts/snapdragon/qdc/readme.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-sovereign-product/src/scripts/snapdragon/qdc/readme.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/scripts/README.md"
+  ],
+  "synced_at": "2026-12-21T21:25:24.007741"
+}
